@@ -112,7 +112,7 @@ footer{text-align:center;color:var(--mute);font-size:11.5px;padding:8px 20px 30p
   if(/Android/i.test(navigator.userAgent)){
     const q=encodeURIComponent, vcf=new URL('miguel-faraj.vcf',location.href).href;
     document.getElementById('save').href='intent://contacts/#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/raw_contact;'
-      +'S.name='+q('Miguel Faraj')+';S.phone='+q('+96170234138')+';i.phone_type=2;S.email='+q('{{EMAIL}}')+';i.email_type=2;'
+      +'S.name='+q('Miguel Faraj')+';S.phone='+q('+96170234138')+';i.phone_type=2;S.email='+q('miguel.faraj@technicaintl.com')+';i.email_type=2;'
       +'S.company='+q('Technica International')+';S.job_title='+q('Senior Digital Engineer')+';S.browser_fallback_url='+q(vcf)+';end';
   }
 }
